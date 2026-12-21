@@ -31,3 +31,12 @@
 #     Сессия закрыта: False
 
 # Решение
+first = int(input("Балл за первый экзамен: "))
+second = int(input("Балл за второй экзамен: "))
+third = int(input("Балл за третий экзамен: "))
+
+count = int(first >= 40) + int(second >= 40) + int(third >= 40)
+all_passed = first >= 40 and second >= 40 and third >= 40
+
+print("Сдано экзаменов:", count)
+print("Сессия закрыта:", all_passed)
