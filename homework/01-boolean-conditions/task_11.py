@@ -49,3 +49,10 @@
 #     False
 
 # Решение
+first = input("Касса 1 открыта (да/нет): ") == "да"
+second = input("Касса 2 открыта (да/нет): ") == "да"
+third = input("Касса 3 открыта (да/нет): ") == "да"
+
+result = (first and not second and not third) or (not first and second and not third) or (not first and not second and third)
+
+print(result)
