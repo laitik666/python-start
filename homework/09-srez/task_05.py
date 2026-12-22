@@ -27,8 +27,8 @@ seat = slice(7, 8)
 
 ticket = input()
 print(
-    "Поезд", ticket[train_number] +
-    ", вагон", ticket[carriage_number] +
-    ", класс", ticket[carriage_class] +
-    ", место", ticket[seat]
+    "Поезд " + ticket[train_number] +
+    ", вагон " + ticket[carriage_number] +
+    ", класс " + ticket[carriage_class] +
+    ", место " + ticket[seat]
 )
