@@ -30,3 +30,11 @@
 #   Сумма: 3
 
 # Решение
+revenue = []
+for _ in range(6):
+    revenue.append(int(input()))
+total = 0
+for index in range(len(revenue)):
+    if index % 2 == 0:
+        total += revenue[index]
+print("Сумма:", total)
