@@ -28,3 +28,6 @@
 #     Слов: 0
 
 # Решение
+phrase = input("Фраза: ")
+words = phrase.split()
+print("Слов:", len(words))
