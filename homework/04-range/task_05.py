@@ -26,3 +26,6 @@
 #   Сумма: 165
 
 # Решение
+n = int(input())
+total = sum(range(3, n + 1, 3))
+print("Сумма:", total)
