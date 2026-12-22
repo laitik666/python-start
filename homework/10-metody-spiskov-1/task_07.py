@@ -39,3 +39,19 @@
 #   Всего: 1
 
 # Решение
+first_count = int(input())
+first_branch = []
+
+for _ in range(first_count):
+    first_branch.append(int(input()))
+
+second_count = int(input())
+second_branch = []
+
+for _ in range(second_count):
+    second_branch.append(int(input()))
+
+first_branch.extend(second_branch)
+
+print(first_branch)
+print("Всего:", len(first_branch))
