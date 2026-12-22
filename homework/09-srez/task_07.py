@@ -30,3 +30,16 @@
 #   
 
 # Решение
+start_time = slice(0, 5)
+end_time = slice(6, 11)
+room = slice(12, None)
+
+count = int(input())
+
+for _ in range(count):
+    lesson = input()
+    print(
+        lesson[room] + ": начало " +
+        lesson[start_time] + ", конец " +
+        lesson[end_time]
+    )
