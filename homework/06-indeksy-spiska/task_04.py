@@ -32,3 +32,8 @@
 #   4) d
 
 # Решение
+items = []
+for _ in range(4):
+    items.append(input())
+for number, item in enumerate(items, start=1):
+    print(f"{number}) {item}")
