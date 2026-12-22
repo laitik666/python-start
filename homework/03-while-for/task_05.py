@@ -35,3 +35,11 @@
 #     Доступ разрешён
 
 # Решение
+correct_pin = "4821"
+for attempt in range(3):
+    pin = input("PIN-код: ")
+    if pin == correct_pin:
+        print("Доступ разрешён")
+        break
+else:
+    print("Карта заблокирована")
