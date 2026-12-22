@@ -29,3 +29,9 @@
 #   С конца:
 
 # Решение
+every_other_day = slice(None, None, 2)
+reverse = slice(None, None, -1)
+
+training = input()
+print("Через день:", training[every_other_day])
+print("С конца:", training[reverse])
