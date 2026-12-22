@@ -26,3 +26,9 @@
 #   [5, 5, 5, 5]
 
 # Решение
+scores = []
+for _ in range(4):
+    scores.append(int(input()))
+for index in range(len(scores)):
+    scores[index] += 5
+print(scores)
