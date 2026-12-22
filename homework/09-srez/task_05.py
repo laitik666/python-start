@@ -20,3 +20,15 @@
 #   Поезд 0750, вагон 12, класс K, место C
 
 # Решение
+train_number = slice(0, 4)
+carriage_class = slice(4, 5)
+carriage_number = slice(5, 7)
+seat = slice(7, 8)
+
+ticket = input()
+print(
+    "Поезд", ticket[train_number] +
+    ", вагон", ticket[carriage_number] +
+    ", класс", ticket[carriage_class] +
+    ", место", ticket[seat]
+)
