@@ -36,3 +36,8 @@
 #     Старт!
 
 # Решение
+seconds = int(input("Секунд до старта: "))
+while seconds > 0:
+    print(seconds)
+    seconds -= 1
+print("Старт!")
