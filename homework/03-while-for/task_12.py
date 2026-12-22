@@ -29,5 +29,15 @@
 
 # Решение
 phrase = input("Фраза: ")
-words = phrase.split()
-print("Слов:", len(words))
+spaces = 0
+
+for char in phrase:
+    if char == " ":
+        spaces += 1
+
+if phrase:
+    words = spaces + 1
+else:
+    words = 0
+
+print("Слов:", words)
