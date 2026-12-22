@@ -30,3 +30,9 @@
 #   Итого в 1 раз
 
 # Решение
+stages = int(input())
+product = 1
+for _ in range(stages):
+    coefficient = int(input())
+    product *= coefficient
+print(f"Итого в {product} раз")
