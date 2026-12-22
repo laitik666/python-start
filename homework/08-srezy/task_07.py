@@ -38,3 +38,9 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+ratings = []
+for _ in range(5):
+    ratings.append(float(input()))
+middle_ratings = ratings[1:-1]
+average = sum(middle_ratings) / len(middle_ratings)
+print(f"Итоговая оценка: {average:.2f}")
