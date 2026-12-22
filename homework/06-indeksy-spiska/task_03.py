@@ -36,3 +36,8 @@
 #   7
 
 # Решение
+prices = []
+for _ in range(5):
+    prices.append(int(input()))
+for index in range(len(prices) - 1, -1, -1):
+    print(prices[index])
