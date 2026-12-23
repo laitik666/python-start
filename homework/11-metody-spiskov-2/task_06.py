@@ -28,3 +28,10 @@
 #   Позиция: 1
 
 # Решение
+count = int(input())
+products = []
+for _ in range(count):
+    products.append(input())
+wanted = input()
+position = products.index(wanted) + 1
+print("Позиция:", position)
