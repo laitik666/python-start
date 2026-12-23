@@ -35,3 +35,11 @@
 #   Все ответы пустые
 
 # Решение
+count = int(input())
+for i in range(count):
+    answer = input()
+    if answer:
+        print("Первый ответ: №" + str(i + 1) + ", " + answer)
+        break
+else:
+    print("Все ответы пустые")
