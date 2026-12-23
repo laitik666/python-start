@@ -24,3 +24,9 @@
 #   []
 
 # Решение
+count = int(input())
+purchases = []
+for _ in range(count):
+    purchases.append(input())
+del purchases[-1]
+print(purchases)
