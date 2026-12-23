@@ -30,3 +30,12 @@
 #   Сидоров: 2
 
 # Решение
+count = int(input())
+names = []
+marks = []
+for _ in range(count):
+    names.append(input())
+for _ in range(count):
+    marks.append(int(input()))
+for i in range(count):
+    print(names[i] + ":", marks[i])
