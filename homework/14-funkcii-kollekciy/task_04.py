@@ -32,3 +32,12 @@
 #   Жары не было
 
 # Решение
+count = int(input())
+hot_days = []
+for _ in range(count):
+    temperature = int(input())
+    hot_days.append(temperature > 30)
+if any(hot_days):
+    print("Жара была")
+else:
+    print("Жары не было")
