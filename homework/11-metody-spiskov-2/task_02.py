@@ -26,3 +26,10 @@
 #   []
 
 # Решение
+count = int(input())
+queue = []
+for _ in range(count):
+    queue.append(input())
+called = queue.pop(0)
+print("Вызван:", called)
+print(queue)
