@@ -47,3 +47,13 @@
 #   Доставок нет
 
 # Решение
+count = int(input())
+late = []
+for _ in range(count):
+    delay = int(input())
+    late.append(delay > 0)
+if count == 0:
+    print("Доставок нет")
+else:
+    percent = sum(late) / count * 100
+    print("Просрочено: %.2f%%" % percent)
