@@ -28,3 +28,10 @@
 #   Заполнено: 0
 
 # Решение
+count = int(input())
+filled = 0
+for _ in range(count):
+    answer = input()
+    if answer:
+        filled += 1
+print("Заполнено:", filled)
