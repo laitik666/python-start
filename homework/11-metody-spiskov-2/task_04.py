@@ -32,3 +32,9 @@
 #   []
 
 # Решение
+count = int(input())
+readings = []
+for _ in range(count):
+    readings.append(int(input()))
+readings.sort()
+print(readings)
