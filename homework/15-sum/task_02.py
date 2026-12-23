@@ -31,3 +31,12 @@
 #   Чеков нет
 
 # Решение
+count = int(input())
+receipts = []
+for _ in range(count):
+    receipts.append(float(input()))
+if count == 0:
+    print("Чеков нет")
+else:
+    average = sum(receipts) / count
+    print("Средний чек: %.2f" % average)
