@@ -33,3 +33,8 @@
 #   Троек: 0
 
 # Решение
+count = int(input())
+marks = []
+for _ in range(count):
+    marks.append(int(input()))
+print("Троек:", marks.count(3))
