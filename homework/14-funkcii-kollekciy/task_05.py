@@ -32,3 +32,13 @@
 #   Заказов нет
 
 # Решение
+count = int(input())
+paid = []
+for _ in range(count):
+    paid.append(input() == "да")
+if count == 0:
+    print("Заказов нет")
+elif all(paid):
+    print("Все оплачены")
+else:
+    print("Есть неоплаченные")
