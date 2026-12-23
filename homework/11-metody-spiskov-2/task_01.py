@@ -26,3 +26,10 @@
 #   []
 
 # Решение
+count = int(input())
+answers = []
+for _ in range(count):
+    answers.append(input())
+removed = answers.pop()
+print("Убран:", removed)
+print(answers)
