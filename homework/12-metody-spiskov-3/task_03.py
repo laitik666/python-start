@@ -25,3 +25,9 @@
 #   [70]
 
 # Решение
+count = int(input())
+times = []
+for _ in range(count):
+    times.append(int(input()))
+times.reverse()
+print(times)
