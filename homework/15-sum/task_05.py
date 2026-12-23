@@ -30,3 +30,9 @@
 #   Общий вес: 0.00 кг
 
 # Решение
+count = int(input())
+weights = []
+for _ in range(count):
+    weights.append(float(input()))
+total = sum(weights)
+print("Общий вес: %.2f кг" % total)
