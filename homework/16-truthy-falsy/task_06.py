@@ -33,3 +33,10 @@
 #   Закончилось позиций: 0
 
 # Решение
+count = int(input())
+empty = 0
+for _ in range(count):
+    amount = int(input())
+    if not amount:
+        empty += 1
+print("Закончилось позиций:", empty)
