@@ -30,3 +30,10 @@
 #   Исходный: [10, 30, 20]
 
 # Решение
+count = int(input())
+results = []
+for _ in range(count):
+    results.append(int(input()))
+best = sorted(results, reverse=True)
+print("Лучшие:", best[:3])
+print("Исходный:", results)
