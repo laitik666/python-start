@@ -33,3 +33,13 @@
 #   Отрицательных нет
 
 # Решение
+count = int(input())
+first_negative = None
+for _ in range(count):
+    number = int(input())
+    if number < 0 and first_negative is None:
+        first_negative = number
+if first_negative is None:
+    print("Отрицательных нет")
+else:
+    print("Первое отрицательное:", first_negative)
