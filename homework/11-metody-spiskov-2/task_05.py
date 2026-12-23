@@ -24,3 +24,12 @@
 #   []
 
 # Решение
+basket = []
+while True:
+    product = input()
+    if product == "конец":
+        break
+    basket.append(product)
+print(basket)
+basket.clear()
+print(basket)
