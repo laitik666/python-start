@@ -35,3 +35,13 @@
 #   Дней теплее среднего: 0
 
 # Решение
+count = int(input())
+temperatures = []
+for _ in range(count):
+    temperatures.append(float(input()))
+average = sum(temperatures) / count
+days = 0
+for temperature in temperatures:
+    if temperature > average:
+        days += 1
+print("Дней теплее среднего:", days)
